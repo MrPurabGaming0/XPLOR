@@ -1,0 +1,6 @@
+{
+  "name": "XPLOR",
+  "description": "Production-grade dark-first Android file manager with an integrated Wireless Debugging ADB engine for browsing and managing restricted directories, transfer queues, and archives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

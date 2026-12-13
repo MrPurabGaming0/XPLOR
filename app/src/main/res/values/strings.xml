@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">XPLOR</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_browse">Files</string>
+    <string name="nav_transfers">Transfers</string>
+    <string name="nav_bookmarks">Bookmarks</string>
+    <string name="nav_adb">ADB Bridge</string>
+    <string name="permission_normal">Normal access</string>
+    <string name="permission_saf">SAF access</string>
+    <string name="permission_adb">ADB access</string>
+    <string name="permission_unavailable">Permission unavailable</string>
+    <string name="adb_channel_name">XPLOR ADB &amp; Transfers</string>
+    <string name="adb_channel_desc">Status for active ADB Wireless Debugging bridge and background file transfers</string>
+</resources>
